@@ -1,6 +1,6 @@
 쓴 것과 허가
 
-이 시험판과 홈페이지에 든 다른 사람의 것과 그 허가입니다. 게임의 그림, 글, 코드는 여기에 들지 않으며 권리를 넘기지 않습니다.
+이 시험판과 홈페이지에 든 다른 사람의 것과 그 허가입니다. 게임의 그림, 소리, 글, 코드는 여기에 들지 않으며 권리를 넘기지 않습니다.
 
 1. Godot Engine (MIT)
 2. 움직임 자료 (CMU Graphics Lab Motion Capture Database, Mesh2Motion, 닭의 걸음을 잰 논문)
@@ -924,7 +924,7 @@ SOFTWARE.
 
 4. 글꼴
 
-제목: Song Myung. 본문: Gowun Dodum. 굵은 글: Gowun Batang Bold. 웹에 맞게 글자를 나누어 담았습니다.
+제목: Song Myung. 본문: Gowun Dodum. 굵은 글과 앱 안의 제목: Gowun Batang Bold. 웹에 맞게 글자를 나누어 담았습니다.
 
 ------------------------------------------------------------------------
 Copyright 2018 The SongMyung Project Authors
