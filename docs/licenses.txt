@@ -3,7 +3,7 @@
 이 시험판과 홈페이지에 든 다른 사람의 것과 그 허가입니다. 게임의 그림, 글, 코드는 여기에 들지 않으며 권리를 넘기지 않습니다.
 
 1. Godot Engine (MIT)
-2. 움직임 자료 (CMU Graphics Lab Motion Capture Database)
+2. 움직임 자료 (CMU Graphics Lab Motion Capture Database, Mesh2Motion, 닭의 걸음을 잰 논문)
 3. Rust와 안드로이드의 꾸러미
 4. 글꼴 (SIL Open Font License 1.1)
 5. Godot Engine에 든 다른 것
@@ -40,6 +40,9 @@ SOFTWARE.
 
 The data used in this project was obtained from mocap.cs.cmu.edu.
 The database was created with funding from NSF EIA-0196217.
+
+Human and bird animations: Mesh2Motion (CC0 1.0), https://github.com/scottpetrovic/mesh2motion-app
+Broiler gait measurements: Caplen G. et al. (2012), PLoS ONE 7(7): e40800 (CC BY), https://doi.org/10.1371/journal.pone.0040800
 
 ========================================================================
 
